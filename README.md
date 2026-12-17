@@ -9,7 +9,7 @@ Windows 11 個人工具集。每個專案使用獨立資料夾，以下連結包
 | --- | --- |
 | [Python/rename-keeper](Python/rename-keeper/) | 檔案批次重新命名 |
 | [Python/merge-cover](Python/merge-cover/) | 媒體封面嵌入 |
-| [Python/video-to-audio](Python/video-to-audio/) | 影片轉音訊 |
+| [Python/video-to-audio](Python/video-to-audio/) | [Videos to Music](Python/video-to-audio/README.md) · MP4 轉 320 kbps MP3，含 GUI 與自動封面 |
 | [Python/whisper-transcribe](Python/whisper-transcribe/) | Whisper 語音轉文字 |
 | [PowerShell](PowerShell/) | PowerShell 腳本 |
 | [Batch](Batch/) | Windows 批次檔 |
