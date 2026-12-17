@@ -1,0 +1,22 @@
+QWidget {font: 16px "Microsoft JhengHei UI"; color:#192741; background:#f5f7fb}
+QLabel {background:transparent}
+#bar,#card {background:white;border:1px solid #dfe5ef}
+#card {border-radius:20px}
+#heading {font-size:22px;font-weight:bold}
+#title,#mp3 {font-size:32px;font-weight:bold}
+#mp3,#accent {color:#414ad2;font-weight:bold}
+#muted {color:#53637b}
+#bold {font-weight:bold}
+#badge {background:#dcf5ef;color:#007967;font-weight:bold;padding:9px 22px;border-radius:18px}
+#banner {background:#eef0ff;border-radius:14px}
+#drop {background:#f6f7ff;border:2px dashed #929bea;border-radius:12px;padding:5px}
+QPushButton {background:white;color:#414ad2;border:1px solid #aab1e5;padding:9px 14px;border-radius:9px;font-weight:bold}
+QPushButton:hover {background:#eef0ff}
+QPushButton:disabled {color:#8994a6;border-color:#dfe5ef;background:#f7f8fb}
+QPushButton#primary {background:#464ee0;color:white;padding:12px 30px;font-size:18px;border:none}
+QPushButton#primary:hover {background:#353bc3}
+QPushButton#primary:disabled {background:#c5c9e4}
+QTableWidget {background:white;border:0;selection-background-color:#e4e8ff;selection-color:#192741}
+QTableWidget::item {border-bottom:1px solid #e6eaf2;padding:4px}
+QHeaderView::section {background:#f5f7fb;color:#53637b;border:none;padding:10px}
+QToolTip {background:white;color:#192741;padding:6px}
