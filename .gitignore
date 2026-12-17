@@ -1,0 +1,56 @@
+# Windows and editors
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vs/
+.idea/
+*.swp
+
+# Python environments, caches and builds
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+*.local.json
+
+# Local runs and model weights
+[Ii]nput/
+[Oo]utput/
+*.log
+*.tmp
+*.safetensors
+*.pt
+*.onnx
+*.gguf
+Python/whisper-transcribe/models/
+Python/rename-keeper/counter.txt
+
+# Personal media
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
